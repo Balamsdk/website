@@ -1,0 +1,61 @@
+# robots.txt — Balamurugan I · Portfolio
+# Allow all standard search engines full access.
+
+User-agent: *
+Allow: /
+
+# --- AI / LLM crawlers: explicitly welcomed (AI SEO / GEO) ---
+# Allowing these lets answer engines cite and surface this profile.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+Sitemap: https://balamurugan-portfolio-ten.vercel.app/sitemap.xml
+Host: balamurugan-portfolio-ten.vercel.app
