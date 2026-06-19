@@ -57,5 +57,5 @@ Allow: /
 User-agent: meta-externalagent
 Allow: /
 
-Sitemap: https://balamurugan-portfolio-ten.vercel.app/sitemap.xml
-Host: balamurugan-portfolio-ten.vercel.app
+Sitemap: https://balamurugani.vercel.app/sitemap.xml
+Host: balamurugani.vercel.app
